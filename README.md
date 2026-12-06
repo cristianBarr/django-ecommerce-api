@@ -70,6 +70,15 @@ python manage.py runserver
 
 Documentación interactiva (DRF): `http://127.0.0.1:8000/api/`
 
+### Alternativa: Docker
+
+```bash
+docker compose up --build
+```
+
+Levanta PostgreSQL y la API juntas (aplica migraciones solo). La API queda en
+`http://127.0.0.1:8000`. No hace falta tener PostgreSQL instalado.
+
 ## 🔐 Variables de entorno
 
 Ver `.env.example`: `SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS`, `DB_NAME`,
@@ -90,6 +99,6 @@ python manage.py test
 ## 🗺️ Roadmap
 
 - [ ] Tests de endpoints (productos, carrito, órdenes)
-- [ ] Dockerfile + docker-compose
+- [x] Dockerfile + docker-compose
 - [ ] Documentación con drf-spectacular (OpenAPI)
 - [ ] Deploy de demo
