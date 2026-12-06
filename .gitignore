@@ -1,18 +1,32 @@
-# Django
-*.sqlite3
+# Python
 __pycache__/
-*.pyc
-
-# Entorno virtual
+*.py[cod]
+*.egg-info/
+.venv/
 venv/
 
-# IDE/Editor
+# Django
+*.sqlite3
+db.sqlite3
+staticfiles/
+media/
+*.log
+
+# Entorno (secretos)
+.env
+.env.*
+!.env.example
+token.env
+
+# IDE
 .vscode/
 .idea/
 
-# Archivos de entorno
-.env
-.env.local
-.env.production
-*.sqlite3
-__pycache__/
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sistema
+.DS_Store
+Thumbs.db
